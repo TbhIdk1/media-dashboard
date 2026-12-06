@@ -1,0 +1,10 @@
+{
+  "id": "media-dashboard",
+  "name": "Media Dashboard",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Dedicated view controller, preview mode manager, and ribbon launcher for Obsidian Media Dashboard.",
+  "author": "tbh",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
